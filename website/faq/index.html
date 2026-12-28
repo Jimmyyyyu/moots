@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090a">
+  <title>Support &amp; FAQ — moots</title>
+  <meta name="description" content="Find moots support and search answers about downloads, getting started, worlds, roles, posts, DMs, story progress and your account.">
+  <link rel="icon" href="../assets/mascot.svg">
+  <link rel="stylesheet" href="../style.css?v=f5eac5e0">
+  <link rel="stylesheet" href="faq.css?v=ddf12a2c">
+  <script src="../stores.js?v=b8b8ba01" defer></script>
+  <script src="../subnav.js?v=e4015aac" defer></script>
+  <script src="../download/download.js?v=3e289bf6" defer></script>
+  <script src="faq.js?v=082b2be4" defer></script>
+</head>
+<body id="top">
+  <header class="subnav">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html#home" aria-label="moots home"><img src="../assets/brand.svg" alt="moots" width="148" height="33"></a>
+      <nav id="links" class="site-links" aria-label="Main navigation">
+        <a href="../index.html#home">Home</a>
+        <a href="../index.html#how">How to play</a>
+        <a href="../index.html#worlds">Worlds</a>
+        <a href="../faq/index.html" aria-current="page">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="button get" href="../download/index.html">Get the app
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+        </a>
+        <button type="button" class="hamburger" aria-expanded="false" aria-controls="links" aria-label="Menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <nav class="breadcrumb wrap" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../index.html#home">Home</a></li>
+      <li aria-current="page">Support &amp; FAQ</li>
+    </ol>
+  </nav>
+  <main class="faq-library wrap" id="faq" aria-labelledby="library-title">
+    <div class="library-hero">
+      <div class="library-headline">
+        <h1 id="library-title">How can we <span class="help-word"><span class="reader">help?</span><img src="help-type.webp" alt="" width="1024" height="400"></span></h1>
+        <img class="library-friend" src="search-pal.webp" alt="" width="768" height="768">
+      </div>
+      <div class="library-search" role="search" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <label class="reader" for="faq-search">Search questions and answers</label>
+        <input id="faq-search" type="search" placeholder="Search questions &amp; answers" autocomplete="off" aria-controls="faq-results" aria-keyshortcuts="/">
+        <kbd aria-hidden="true">/</kbd>
+        <button id="faq-clear" type="button" aria-label="Clear search" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p class="library-contact">Need help? Email <a href="mailto:support@mymoots.ai">support@mymoots.ai</a></p>
+    </div>
+    <div class="library-body">
+      <div class="topic-filter" hidden>
+        <div id="faq-topics" role="group" aria-label="Filter by topic">
+          <button type="button" data-filter="all"><img src="topic-all.webp" alt="" width="144" height="144">All questions</button>
+          <button type="button" data-filter="start"><img src="topic-start.webp" alt="" width="144" height="144">Getting started</button>
+          <button type="button" data-filter="worlds"><img src="topic-worlds.webp" alt="" width="144" height="144">Worlds &amp; roles</button>
+          <button type="button" data-filter="posts"><img src="topic-posts.webp" alt="" width="144" height="144">Posts &amp; DMs</button>
+          <button type="button" data-filter="progress"><img src="topic-progress.webp" alt="" width="144" height="144">Story progress</button>
+          <button type="button" data-filter="account"><img src="topic-account.webp" alt="" width="144" height="144">Account &amp; data</button>
+        </div>
+        <label class="topic-select">
+          <img src="topic-all.webp" alt="" width="144" height="144">
+          <select id="faq-select" aria-label="Filter by topic"></select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+      </div>
+      <div class="questions" id="faq-results">
+        <p id="faq-status" role="status" aria-atomic="true"></p>
+        <div id="faq-empty" hidden>
+          <h2>No questions found</h2>
+          <p>Try a different keyword or choose another topic.</p>
+          <button class="text-link" id="faq-reset" type="button">Show all questions</button>
+        </div>
+        <section data-topic="start" aria-labelledby="start-title">
+          <h2 id="start-title">Getting started</h2>
+          <details data-keywords="介绍 是什么 游戏 玩法">
+            <summary>What is moots?</summary>
+            <div><p>moots is a social storytelling game. You play a character in a fictional world where a post, a private message or a choice you make can change the story.</p></div>
+          </details>
+          <details data-keywords="download install iOS Android iPhone release launch 下载 安装 上线 苹果 安卓 应用商店">
+            <summary>Where can I get moots?</summary>
+            <div><p><span id="store-summary">moots is coming soon to the App Store and Google Play.</span> Visit the <a href="../download/index.html">download page</a> to check availability for iPhone and Android.</p></div>
+          </details>
+          <details data-keywords="browser web desktop computer explore here 电脑 网页 浏览 手机">
+            <summary>Can I play on this website?</summary>
+            <div><p>On the website, you can <a href="../index.html#worlds">browse worlds by genre</a> and <a href="../index.html#how">see how a story unfolds</a> from the first post to a plot twist. To play your own story, use the moots app.</p></div>
+          </details>
+          <details data-keywords="begin new player setup 新手 开始 创建角色 好友">
+            <summary>How do I start my first story?</summary>
+            <div><p>In Explore, pick a world and tap Play this world. Give your character a name, choose a role and pick a closest friend. They’ll message you after your first post.</p></div>
+          </details>
+        </section>
+        <section data-topic="worlds" aria-labelledby="worlds-title">
+          <h2 id="worlds-title">Worlds &amp; roles</h2>
+          <details data-keywords="categories genre 分类 题材 世界 校园 音乐 恋爱 悬疑 明星">
+            <summary>What kinds of worlds can I explore?</summary>
+            <div><p>Browse <a href="../index.html#worlds">worlds by genre</a> for K-pop, campus, mystery, music, romance and celebrity stories. In Midnight FM, for example, you host a late-night campus radio show.</p></div>
+          </details>
+          <details data-keywords="modes free form 模式 自由 剧情 玩法">
+            <summary>What’s the difference between Arc and Freeform?</summary>
+            <div><p>In Arc, your choices shape the messages you receive and how the story ends. In Freeform, you can post, build friendships and join events at your own pace.</p></div>
+          </details>
+          <details data-keywords="switch multiple save resume 切换世界 多个世界 存档 进度 继续">
+            <summary>Can I play more than one world?</summary>
+            <div><p>Yes. Each world keeps its own character and story progress. Open the Hub and choose a world under Continue playing to pick up where you left off.</p></div>
+          </details>
+          <details data-keywords="ugc creator rewards build publish 自建世界 创建世界 创作者 奖励 激励">
+            <summary>Can I create my own world?</summary>
+            <div><p>We’re building <a href="../creators/index.html">creator tools</a> so you can design a cast, choose the player’s role and write the opening scene. Publishing is still in development, and we’re planning rewards for creators.</p></div>
+          </details>
+        </section>
+        <section data-topic="posts" aria-labelledby="posts-title">
+          <h2 id="posts-title">Posts &amp; DMs</h2>
+          <details data-keywords="posting feed prompt 发帖 帖子 动态 任务">
+            <summary>What should I write in my first post?</summary>
+            <div><p>Your first quest gives you a draft that fits your role. Use it as a starting point, then tap Publish first post to share it with your world.</p></div>
+          </details>
+          <details data-keywords="replies comments characters players 回复 评论 角色 真人 发帖">
+            <summary>Who replies to my posts?</summary>
+            <div><p>The fictional characters in your world reply. A friend might cheer you on in the comments, then send you the real story in a private message.</p></div>
+          </details>
+          <details data-keywords="chat messaging direct messages DMs 私信 聊天 消息 公开 发帖">
+            <summary>How is a DM different from a post?</summary>
+            <div><p>Characters in your world can react to a post on the feed. To send a private message (DM), open Messages, start a new message and search for a character by name.</p></div>
+          </details>
+          <details data-keywords="saved favorite save bookmark 收藏 帖子 保存">
+            <summary>How can I save a post for later?</summary>
+            <div><p>Tap the bookmark icon on a post. To find it again, open your profile in the same world and tap Bookmarks.</p></div>
+          </details>
+        </section>
+        <section data-topic="progress" aria-labelledby="progress-title">
+          <h2 id="progress-title">Story progress</h2>
+          <details data-keywords="track progress objective goals quest 剧情进度 里程碑 任务 目标">
+            <summary>How do I know what to do next?</summary>
+            <div><p>Open Milestones in an Arc world to see your main goal and the steps you’ve completed. Check your current quest for a way to move the story forward.</p></div>
+          </details>
+          <details data-keywords="choice choices decision 剧情 转折 选择 选项">
+            <summary>What is a Plot Twist?</summary>
+            <div><p>It’s a moment when you decide how your character reacts. Pick one of the suggested responses or write your own. Your answer can change what happens next.</p></div>
+          </details>
+          <details data-keywords="endings completed replay 通关 结局 完成 剧情">
+            <summary>What happens when I finish a story?</summary>
+            <div><p>Complete the main goal and milestones to see your ending. You can keep playing, revisit the ending from Milestones or start another world.</p></div>
+          </details>
+          <details data-keywords="reset start over replay 重置 重新开始 重玩 进度">
+            <summary>Can I restart a world?</summary>
+            <div><p>Yes. In Settings, choose Restart this world and confirm. Restarting clears your posts, messages and achievements in that world. Your other worlds keep their progress.</p></div>
+          </details>
+        </section>
+        <section data-topic="account" aria-labelledby="account-title">
+          <h2 id="account-title">Account &amp; data</h2>
+          <details data-keywords="login sign in register signup 账号 帐号 登录 注册">
+            <summary>Do I need an account to browse the site?</summary>
+            <div><p>No. You can explore worlds and check store availability without signing in. Visiting the site doesn’t create a player profile.</p></div>
+          </details>
+          <details data-keywords="profile avatar name 角色 名字 昵称 头像 修改资料">
+            <summary>Can I change my character’s profile?</summary>
+            <div><p>Open Profile in the world you’re playing and choose Edit Profile. Your changes apply to that character, so you can have a different identity in each world.</p></div>
+          </details>
+          <details data-keywords="privacy policy personal data 隐私 政策 数据">
+            <summary>Where can I read about privacy?</summary>
+            <div><p>Our <a href="../privacy/index.html">Privacy Policy</a> explains how moots handles your information on the website and in the app, including your profiles, messages and saved stories. It also explains how to exercise your privacy rights.</p></div>
+          </details>
+          <details data-keywords="account deletion remove erase 注销账号 删除账号 注销账户 删除数据">
+            <summary>How do I delete my account?</summary>
+            <div><p>From the Hub, open Profile, go to Settings and choose Delete account. If you’ve uninstalled moots or can’t sign in, you can <a href="../terms/index.html#account">request account and data deletion by email</a> without reinstalling the app.</p></div>
+          </details>
+        </section>
+      </div>
+    </div>
+  </main>
+<footer class="site-footer">
+  <div class="footer-main wrap">
+    <a class="signature" href="../index.html" aria-label="moots home">
+      <img src="../assets/brand.svg" alt="moots" width="738" height="165">
+    </a>
+    <div class="directory">
+      <nav aria-label="Product">
+        <h2>Product</h2>
+        <a href="../creators/index.html">Creators</a>
+        <a href="../download/index.html">Download</a>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <a href="../about/index.html">About us</a>
+        <a href="../faq/index.html" aria-current="page">Support &amp; FAQ</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h2>Legal</h2>
+        <a href="../privacy/index.html">Privacy</a>
+        <a href="../terms/index.html">Terms</a>
+      </nav>
+    </div>
+    <div class="store-codes" role="group" aria-label="App downloads">
+      <a class="store-code" data-channel="ios">
+        <span class="scan-slot"></span>
+        <span class="store-label"><img src="../assets/ios.svg" alt="" width="18" height="18">App Store</span>
+      </a>
+      <a class="store-code" data-channel="android">
+        <span class="scan-slot"></span>
+        <span class="store-label"><img src="../assets/android.svg" alt="" width="18" height="18">Google Play</span>
+      </a>
+    </div>
+  </div>
+  <div class="colophon wrap">
+    <span>© moots</span>
+    <div class="faq-socials">
+      <svg role="img" aria-label="X" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" d="M18.9 2h3.37l-7.4 8.46L23.58 22h-6.82l-5.34-6.98L5.3 22H1.92l7.93-9.06L1.5 2h6.99l4.83 6.39L18.9 2Zm-1.18 18h1.86L7.48 3.91h-2Z"/>
+      </svg>
+      <svg role="img" aria-label="Instagram" viewBox="0 0 24 24">
+        <g stroke="currentColor" stroke-width="2.1" fill="none">
+          <rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.6"/>
+          <circle cx="12" cy="12" r="4.7"/>
+        </g>
+        <circle cx="18" cy="6" r="1.28"/>
+      </svg>
+      <svg role="img" aria-label="Discord" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" d="M20.32 4.37A19.8 19.8 0 0 0 15.43 2.86a14 14 0 0 0-.62 1.27 18.7 18.7 0 0 0-5.56 0A12.1 12.1 0 0 0 8.6 2.86a19.7 19.7 0 0 0-4.9 1.52C.6 9.03-.25 13.57.17 18.04A19.8 19.8 0 0 0 6.18 21.1a15.2 15.2 0 0 0 1.31-2.13A13 13 0 0 1 5.43 18l.51-.4a14.3 14.3 0 0 0 12.13 0l.5.4a12.5 12.5 0 0 1-2.07.98 15.4 15.4 0 0 0 1.32 2.12 19.8 19.8 0 0 0 6.02-3.07c.5-5.2-.86-9.7-3.52-13.66ZM8.04 15.3a2.16 2.43 0 1 1 0-4.86 2.16 2.43 0 0 1 0 4.86Zm7.92 0a2.16 2.43 0 1 1 0-4.86 2.16 2.43 0 0 1 0 4.86Z"/>
+      </svg>
+    </div>
+    <a href="#top" aria-label="Back to top">Back to top
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg>
+    </a>
+  </div>
+</footer>
+</body>
+</html>
