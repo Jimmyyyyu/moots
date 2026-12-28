@@ -1,0 +1,64 @@
+.creators {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-content:center;
+  gap:clamp(32px,4.8svh,60px) clamp(40px,6vw,100px);
+  min-height:calc(100svh - var(--header) - 44px - var(--gutter));
+  padding-block:clamp(36px,5svh,80px) clamp(64px,10svh,140px);
+}
+.creator-status {
+  display:flex;align-items:center;gap:9px;
+  color:var(--ice);font-size:clamp(15px,1.2vw,19px);font-weight:500;letter-spacing:-.02em
+}
+.creator-status img{width:2.1em;height:auto;rotate:-12deg}
+.creator-intro h1{font-size:clamp(50px,7.45vw,116px);line-height:1.04;margin:.29em 0 .36em}
+.creator-intro h1 span{display:block}
+.creator-lead,.creator-rewards p{
+  max-width:43ch;text-wrap:pretty;font-size:clamp(16px,1.34vw,21px);
+  line-height:1.6;color:#c6c9d0;letter-spacing:-.016em
+}
+.creator-rewards h2{
+  display:flex;align-items:center;font-size:clamp(21px,1.9vw,30px);
+  letter-spacing:-.035em;line-height:1.25
+}
+.creator-rewards .silver{width:1.28em;margin-right:.35em;rotate:-12deg}
+.creator-rewards p{font-size:clamp(15px,1.2vw,19px);margin-top:.65em;color:var(--grey)}
+
+/* A pair of prints with the moots radio mascot. */
+.creator-art{
+  grid-column:2;grid-row:1/3;align-self:center;
+  position:relative;container-type:inline-size;width:100%;aspect-ratio:1.15;
+  margin:0;isolation:isolate
+}
+.creator-art::before,.creator-art .backdrop{
+  position:absolute;width:86%;height:82%;border-radius:4.8cqw
+}
+.creator-art .backdrop{
+  top:6%;left:4%;rotate:-10deg;object-fit:cover;
+  padding:2.1%;background:#bcb1fb
+}
+.creator-art::before{
+  content:"";z-index:1;top:11%;left:9%;background:#f6f6fa;rotate:6deg
+}
+.creator-art .creator-cover{
+  position:absolute;z-index:2;left:11.9%;top:13.5%;width:81.8%;height:61%;
+  rotate:6deg;object-fit:cover;border-radius:3.2cqw
+}
+.creator-art figcaption{
+  position:absolute;z-index:2;left:10.6%;top:74.5%;rotate:6deg;
+  color:#121319;font-size:6.5cqw;font-weight:600;letter-spacing:-.047em
+}
+.creator-art .mascot{
+  position:absolute;z-index:3;right:-1%;bottom:1%;width:35%;height:auto;rotate:-10deg
+}
+.creator-art svg{
+  position:absolute;z-index:3;right:0;top:1%;width:12%;height:auto;
+  stroke:var(--ice);stroke-width:5;rotate:6deg
+}
+@media(max-width:760px){
+  .creators{grid-template-columns:1fr;text-align:center;gap:34px;padding-block:26px 56px}
+  .creator-intro h1{font-size:clamp(44px,12.65vw,80px)}
+  .creator-status,.creator-rewards h2{justify-content:center}
+  .creator-lead,.creator-rewards p{max-width:36ch;margin-inline:auto}
+  .creator-art{grid-area:auto;width:min(92%,420px);margin:auto}
+}

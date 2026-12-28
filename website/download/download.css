@@ -1,0 +1,106 @@
+.download-body {
+  text-align:center;
+  margin-top:var(--gutter);
+  padding:clamp(46px,7svh,96px) 0;
+  background:#101215;
+  border-radius:var(--corner);
+}
+.download-title {
+  position:relative;
+  width:fit-content;
+  margin:auto;
+}
+.download-title h1 {
+  font-size:clamp(42px,min(8vw,11.5svh),120px);
+  white-space:nowrap;
+}
+.download-title h1 span {display:inline}
+.download-title .silver {
+  position:absolute;
+  width:17%;
+  right:113%;
+  top:54%;
+  rotate:-16deg;
+}
+.download-title .silver:last-child {
+  --pos:100% 100%;
+  width:16%;
+  left:113%;
+  top:-16%;
+  rotate:14deg;
+}
+.platforms {
+  --side:clamp(200px,min(23vw,29svh),290px);
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0,var(--side)));
+  justify-content:center;
+  gap:clamp(24px,5vw,80px);
+  margin-top:clamp(46px,8svh,96px);
+}
+.platform {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  border-radius:26px;
+}
+.platform:not([href]) {cursor:default;transform:none}
+.scan-slot {
+  display:grid;
+  place-items:center;
+  width:100%;
+  aspect-ratio:1;
+  background:#191a1e;
+  border-radius:var(--corner);
+  overflow:hidden;
+}
+.scan-slot svg {
+  height:100%;
+  width:100%;
+  color:var(--ice);
+  stroke-width:1.05;
+}
+.scan-slot:has(img) {background:white}
+.scan-slot img {width:86%;height:auto}
+.platform-name {
+  display:flex;
+  align-items:center;
+  gap:.4em;
+  margin-top:clamp(18px,2vw,28px);
+  font-size:clamp(20px,1.85vw,27px);
+  font-weight:600;
+  line-height:1.3;
+  letter-spacing:-.035em;
+}
+.platform-name svg {stroke:none}
+[data-channel="ios"] .platform-name svg {margin-top:-.15em}
+.platform-state {
+  color:var(--grey);
+  font-size:clamp(14px,1.1vw,16px);
+  line-height:1.5;
+  margin-top:6px;
+  letter-spacing:-.015em;
+}
+.platform[href] .platform-state {color:var(--ice)}
+@media (hover:hover) {
+  .platform[href]:hover .platform-state {text-decoration:underline;text-underline-offset:4px}
+}
+@media (max-width:640px) {
+  .download-title h1 {font-size:9vw}
+  .download-title .silver {right:108%}
+  .download-title .silver:last-child {left:108%}
+  .platforms {gap:3.5vw;--side:min(39vw,212px);margin-top:clamp(36px,7svh,64px)}
+  .platform-name {font-size:clamp(15px,4.55vw,20px)}
+  .platform-state {font-size:13px}
+}
+@media (max-height:520px) and (orientation:landscape) {
+  .download-body {padding-block:22px 32px}
+  .download-title h1 {font-size:40px}
+  .platforms {--side:156px;margin-top:28px}
+  .platform-name {margin-top:12px;font-size:17px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .download-title .silver {animation:bob 5.2s ease-in-out infinite}
+  .download-title .silver:last-child {animation-delay:-2s}
+  .platform {animation:enter .7s .08s var(--ease) backwards}
+  .platform+.platform {animation-delay:.16s}
+}
