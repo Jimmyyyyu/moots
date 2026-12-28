@@ -8,4 +8,4 @@
 
 ## 本地预览
 
-在仓库根目录运行 `python3 -m http.server 8000`，然后访问 `http://localhost:8000/demo/`。发布时请保留本目录中的图片和字体文件。
+在仓库根目录运行 `python3 -m http.server 8000`，然后访问 `http://localhost:8000/demo/`。图片和字体已内嵌在 `index.html` 中，发布时只需这一个文件。
