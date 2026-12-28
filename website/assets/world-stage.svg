@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="falloff" cx="0" cy=".46" r="1">
+      <stop stop-color="#fff" stop-opacity=".108"/>
+      <stop offset=".56" stop-color="#fff" stop-opacity=".056"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="side" stroke="url(#falloff)" fill="none">
+      <path d="M56 0V740M142 0V740M218 0V740M286 0V740M346 0V740M399 0V740M446 0V740M488 0V740M526 0V740
+        M0 25L526 139M0 141L526 210M0 257L526 281M0 373L526 352M0 489L526 423M0 605L526 494M0 721L526 565"/>
+    </g>
+  </defs>
+  <use href="#side"/>
+  <use href="#side" transform="translate(1200) scale(-1 1)"/>
+</svg>
